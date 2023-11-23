@@ -27,4 +27,4 @@ Quiz Maker is a terminal-like program, meaning it uses directories and commands 
 ```
 
 ## Get Started
-The best method to learn is to do, so get started with the [Tutorial](#)!
+The best method to learn is to do, so get started with the [Tutorial](https://github.com/jopo86/QuizMaker/wiki/Tutorial)!
