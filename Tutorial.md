@@ -4,7 +4,7 @@ To get started, you'll need to install Quiz Maker. To do this, either follow the
 ## Make a Quiz!
 Creating a new quiz can be done with the `create` command. Simply type `create` and hit enter. You will be prompted to enter a name for the quiz. Choose anything you want, and hit enter. Notice, your directory is now "Quiz" (it says `Quiz>` on the left). You can rename the quiz later with the `rename` command.
 ***
-Let's add our first question. Use the `addq` command, and you will be prompted to enter the type of question. We'll start with a written question, so enter `wr`. Now you may enter the question, and then the answer. 
+Let's add our first question! Use the `addq` command, and you will be prompted to enter the type of question. We'll start with a written question, so enter `wr`. Now you may enter the question, and then the answer. 
 
 Now let's add a multiple choice question. You can skip entering the type of question by just entering it as an argument. So, let's enter `addq -mc` to add a multiple choice question. Like last time, you may enter the question, but then you must enter the choices for the question. Luckily, this is very simple. For each choice, type what you want, and hit enter. Once you are done, type `-` and hit enter. Then, you can enter the correct answer, which should match one of the choices.
 
