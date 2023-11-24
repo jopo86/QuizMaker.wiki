@@ -3,6 +3,7 @@ Quiz Maker is a terminal-like program, meaning it uses directories and commands 
 
 ## Commands
 ```
+(may have to expand window to see table correctly)\n");
 -------------------------------------------------------------------------------------------------------------------------------
 |     COMMAND     |          EXPLANATION          |     ARGUMENTS    |             ARGS EXPLANATION             |  DIRECTORY  |
 |-----------------------------------------------------------------------------------------------------------------------------|
@@ -12,7 +13,9 @@ Quiz Maker is a terminal-like program, meaning it uses directories and commands 
 |      root       |      go to root directory     |         -        |                    -                     |     any     |
 |      help       |      display help message     |       -more      |       more detailed help msg (this)      |     any     |
 |      docs       | open documentation in browser |         -        |                    -                     |     any     |
+|      tut        |   open tutorial in browser    |         -        |                    -                     |     any     |
 |     create      |        create new quiz        |         -        |                    -                     |     Root    |
+|       sca       |  show correct answer setting  |         -        |                    -                     |     Quiz    |
 |     rename      |          rename quiz          |         -        |                    -                     |     Quiz    |
 |      addq       |          add question         |   -mc, -wr, -tf  |   multiple choice, written, true/false   |     Quiz    |
 |     listq       |       list all questions      |       -more      |            more detailed list            |     Quiz    |
