@@ -1,5 +1,8 @@
+# The Official QuizMaker Tutorial
+Learn all you need to know to get started right here! (Not all commands are covered here, but they are in the [documentation](https://github.com/jopo86/QuizMaker/wiki/Documentation). Check that out after going through this tutorial!
+
 ## Get Started
-To get started, you'll need to install Quiz Maker. To do this, either follow the instructions on the [Home Page](https://github.com/jopo86/QuizMaker), or see [Installation](#) for more detailed instructions for beginners. Once properly installed, run QuizMaker.exe.
+To get started, you'll need to install Quiz Maker. To do this, either follow the instructions on the [home page](https://github.com/jopo86/QuizMaker), or see [installation](#) for more detailed instructions for beginners. Once properly installed, run QuizMaker.exe.
 
 ## Make a Quiz!
 Creating a new quiz can be done with the `create` command. Simply type `create` and hit enter. You will be prompted to enter a name for the quiz. Choose anything you want, and hit enter. Notice, your directory is now "Quiz" (it says `Quiz>` on the left). You can rename the quiz later with the `rename` command.
@@ -32,4 +35,7 @@ Side note: when deleting a group of questions, remember that deleting a question
 Don't lose all your progress! You should save your quiz before exiting the program. This is done by the `save` command, followed by entering a path to save your quiz to. If you don't know much about files, just enter some name that identifies your quiz (don't use spaces). Now, you can close the program safely using the `q` command, or use the `root` command to go back to the root directory (where you started) and stop working on this quiz.
 ***
 Let's say you saved your quiz and closed the program a while ago, and you want to resume working on your quiz. Or, maybe, you saved your quiz and sent the file to someone else so they can take your quiz. Whatever the case may be, you want to load up a quiz from one that you saved. This can be done with the `load` command, followed by entering the path that the quiz is saved in. Make sure you include the ".qms" file extension here (it is optional for saving, but mandatory for loading). For example, if you typed "MyQuiz" when you saved the quiz, it was saved to a file called MyQuiz.qms, so you must enter "MyQuiz.qms" when loading the file up. QMS stands for Quiz Maker Save, and is a custom file format I made to save/load quizzes. Once you have entered the path, you can resume working on the quiz or take the quiz.
+
+## More
+Not all commands were covered here, but now that you have all the core commands down, you can browse the [documentation](https://github.com/jopo86/QuizMaker/wiki/Documentation) to see all of the available commands for the latest version!
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
