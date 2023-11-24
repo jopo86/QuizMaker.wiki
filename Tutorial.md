@@ -2,7 +2,7 @@
 Learn all you need to know to get started right here! (Not all commands are covered here, but they are in the [documentation](https://github.com/jopo86/QuizMaker/wiki/Documentation). Check that out after going through this tutorial!
 
 ## Get Started
-To get started, you'll need to install Quiz Maker. To do this, either follow the instructions on the [home page](https://github.com/jopo86/QuizMaker), or see [installation](#) for more detailed instructions for beginners. Once properly installed, run QuizMaker.exe.
+To get started, you'll need to install Quiz Maker. To do this, either follow the instructions on the [home page](https://github.com/jopo86/QuizMaker), or see [installation](https://github.com/jopo86/QuizMaker/wiki/Installation) for more detailed instructions for beginners. Once properly installed, run QuizMaker.exe.
 
 ## Make a Quiz!
 Creating a new quiz can be done with the `create` command. Simply type `create` and hit enter. You will be prompted to enter a name for the quiz. Choose anything you want, and hit enter. Notice, your directory is now "Quiz" (it says `Quiz>` on the left). You can rename the quiz later with the `rename` command.
