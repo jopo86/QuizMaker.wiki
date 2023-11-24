@@ -1,4 +1,4 @@
-# The Official QuizMaker Tutorial
+# The Official Quiz Maker Tutorial
 Learn all you need to know to get started right here! (Not all commands are covered here, but they are in the [documentation](https://github.com/jopo86/QuizMaker/wiki/Documentation). Check that out after going through this tutorial!
 
 ## Get Started
