@@ -16,7 +16,7 @@ Lastly, we can add a true/false question. Enter the command - you guessed it - `
 You can add as many questions as you want, but they all must be one of these three types. More types will be added later!
 
 ## Take the Quiz!
-Taking your quiz is as simple as the `take` command. You may want to clear your screen before taking the quiz, which can be done with the `clr` command. It's pretty intuitive - it will list each question, the choices if the question is multiple choice, and it will prompt you for the answer. For written questions, type your answer. For multiple choice questions, type your answer as a letter. For true/false questions, type your answer as t or f. Each question will tell you if you were correct or incorrect.
+Taking your quiz is as simple as the `take` command. It's pretty intuitive - it will list each question, the choices if the question is multiple choice, and it will prompt you for the answer. For written questions, type your answer. For multiple choice questions, type your answer as a letter. For true/false questions, type your answer as t or f. Each question will tell you if you were correct or incorrect.
 
 Side note: for multiple choice and true/false questions, it takes the first letter of your answer. So, if you type `cat` and the answer was c, you will get it correct. Likewise, if you type `true` and the answer was t, you will get it correct.
 
