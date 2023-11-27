@@ -85,7 +85,3 @@ Valid in only quiz directory.
 `load`  
 Loads quiz from path of the user's choosing.  
 Valid in only root directory.
-***
-
-## Get Started
-The best method to learn is to do, so get started with the [Tutorial](https://github.com/jopo86/QuizMaker/wiki/Tutorial)!
