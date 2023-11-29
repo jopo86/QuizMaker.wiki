@@ -79,7 +79,8 @@ Clears screen.
 Valid in any directory.
 ***
 `save`  
-Saves quiz to path of the user's choosing.  
+Saves quiz to the file it was previously loaded or saved to.
+ARGUMENTS: `new`: Saves quiz to a new file. This is needed if it is the first time saving the quiz.
 Valid in only quiz directory.
 ***
 `load`  
