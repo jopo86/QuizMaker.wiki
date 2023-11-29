@@ -67,9 +67,10 @@ Valid in only quiz directory.
 Deletes a question number of the user's choosing, pulling back all the questions after it.  
 Valid in only quiz directory.
 ***
-`swapq`
+`swapq`  
 Swaps 2 questions of the user's choosing.  
 Valid in only quiz directory.
+***
 `take`  
 Takes the quiz.  
 Valid in only quiz directory.
